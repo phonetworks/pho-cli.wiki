@@ -1,3 +1,10 @@
+## Requirements
+
+* PHP 5.5+
+* [Box](https://github.com/box-project/box2)
+
+## Process
+
 ```shell
 box build
 mv pho.phar ~
