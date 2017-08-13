@@ -15,5 +15,5 @@ git commit -am "version bump" && git push
 git checkout master
 ```
 
->> On Mac, since sha1sum is not installed by default, one needs to run
->> ```brew install md5sha1sum```
+> On Mac, since sha1sum is not installed by default, one needs to run
+> ```brew install md5sha1sum```
