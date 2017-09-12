@@ -2,7 +2,7 @@
 
 * https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one
 
-```php
+```bash
 vagrant init hashicorp/precise64
 vagrant up
 vagrant ssh
