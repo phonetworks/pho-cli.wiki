@@ -2,6 +2,8 @@
 
 * https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one
 
+* https://gist.github.com/esokullu/ea80dcb8188afa9b9c9ae2d5de09fd92
+
 ```bash
 vagrant init hashicorp/precise64
 vagrant up
