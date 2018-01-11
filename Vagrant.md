@@ -22,7 +22,11 @@ sudo service apache2 restart
 # customization ends
 
 # cleanup
+# make sure redis and neo4j are clean
 sudo apt-get clean
+rm ~/.rediscli_history 
+rm ~/.neo4j/.neo4j_history 
+rm ~/.php_history
 sudo dd if=/dev/zero of=/EMPTY bs=1M
 sudo rm -f /EMPTY
 cat /dev/null > ~/.bash_history && history -c && exit
