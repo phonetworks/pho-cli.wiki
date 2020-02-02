@@ -1,7 +1,7 @@
 ## Requirements
 
 * PHP 5.5+
-* [Box](https://github.com/box-project/box2)
+* Upgraded[Box](https://github.com/humbug/box) -- used to be https://github.com/box-project/box2 👎
 
 ## Process
 
